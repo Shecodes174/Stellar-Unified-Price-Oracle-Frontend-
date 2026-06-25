@@ -16,6 +16,7 @@ WebSocket updates, configurable alerts, and export capabilities.
 | Charts | Recharts |
 | Virtualization | @tanstack/react-virtual |
 | Routing | react-router-dom v7 |
+| State | React Context API |
 | Testing | Vitest (unit) + Playwright (E2E) |
 | Linting | ESLint + Prettier |
 | Hooks | Husky (git hooks) |
